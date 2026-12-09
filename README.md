@@ -1,16 +1,16 @@
-# FischMod
-Just a macro/qol ahk script for Fisch on Roblox
+# FischMod  
+Just a macro/qol ahk script for Fisch on Roblox  
 
-DISCORD INTEGRATION TUTORIAL
-In Discord, press + to create your own private server.
-Open the settings (cog) for a channel, then go to Integrations → Webhooks → New Webhook.
-Press Copy Webhook URL.
-Find the box in the macros discord tab, paste it there
-Set that channel's notifications to All Messages.
-
-What it does
-The macro fishes in Roblox Fisch for you by reading your screen, so Roblox must be open, in front, and 1920x1080 full screen. Each cycle is: cast, wait for SHAKE, shake, reel, recast. Between catches it also checks your rod, bait, weather and the game window.
-A few terms come up throughout:
+DISCORD INTEGRATION TUTORIAL  
+In Discord, press + to create your own private server.  
+Open the settings (cog) for a channel, then go to Integrations → Webhooks → New Webhook.  
+Press Copy Webhook URL.  
+Find the box in the macros discord tab, paste it there  
+Set that channel's notifications to All Messages.  
+  
+What it does  
+The macro fishes in Roblox Fisch for you by reading your screen, so Roblox must be open, in front, and 1920x1080 full screen. Each cycle is: cast, wait for SHAKE, shake, reel, recast. Between catches it also checks your rod, bait, weather and the game window.  
+A few terms come up throughout:  
 • Rod profile. Settings marked * belong to the profile chosen at the top of the settings window, so each rod keeps its own reeling and casting numbers. Everything else is shared by all profiles.
 • UI navigation. A Roblox feature (the \ key, or # on a UK keyboard) that lets the macro press Enter to shake instead of clicking. Turn it on in Roblox before you start.
 • Perfect catch. A fish caught after the bar got onto it, without the bar ever slipping off, and without the reel being paused or interrupted. The macro counts these separately from plain catches, and can tell you why a perfect was lost.
